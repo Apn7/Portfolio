@@ -96,7 +96,7 @@
 
 %-----------SUMMARY-----------
 \section{Summary}
-\small{Full-stack software engineer shipping production enterprise banking systems and remote web applications (Australia). Builds tested, end-to-end features in Java (Spring Boot), TypeScript (Angular, Next.js, React), C\# (ASP.NET Core), PHP (Laravel), and Python (FastAPI) with PostgreSQL, Docker, CI/CD, and applied AI (RAG, vector search). Codeforces max rating 1257.}
+\small{Full-stack software engineer shipping production enterprise banking systems and remote web applications (Australia). Builds tested, end-to-end features in Java (Spring Boot), TypeScript (Angular, Next.js, React), Node.js, PHP (Laravel), and Python (FastAPI) with PostgreSQL, MongoDB, Docker, CI/CD, and applied AI (RAG, vector search, edge CV). Codeforces max rating 1257.}
 \vspace{-5pt}
 
 %-----------EDUCATION-----------
@@ -112,11 +112,11 @@
 \section{Technical Skills}
  \begin{itemize}[leftmargin=0.0in, label={}]
     \small{\item{
-     \textbf{Languages:} Java, TypeScript, JavaScript, Python, C\#, PHP, C++, SQL \\[1pt]
-     \textbf{Backend \& APIs:} Spring Boot (Modulith), ASP.NET Core, FastAPI, Laravel, Node.js/Express, REST APIs, Keycloak, OAuth2, JWT \\[1pt]
+     \textbf{Languages:} Java, TypeScript, JavaScript, Python, PHP, C++, SQL \\[1pt]
+     \textbf{Backend \& APIs:} Spring Boot (Modulith), Node.js/Express, FastAPI, Laravel, REST APIs, Keycloak, OAuth2, JWT \\[1pt]
      \textbf{Frontend:} Angular (signals, standalone), Next.js (App Router), React, Vue.js, Tailwind CSS \\[1pt]
-     \textbf{Databases \& AI:} PostgreSQL (pgvector), MySQL, MongoDB, Hibernate, EF Core, LangChain, Gemini/Groq, RAG, OpenCV, YOLO \\[1pt]
-     \textbf{DevOps \& Testing:} Docker, GitHub Actions CI/CD, Azure, Git, Linux, JUnit, Mockito, xUnit, Jasmine/Karma, Espresso \\[1pt]
+     \textbf{Databases \& AI:} PostgreSQL (pgvector), MongoDB, MySQL, Hibernate, LangChain, Gemini/Groq, RAG, ChromaDB, YOLO \\[1pt]
+     \textbf{DevOps \& Testing:} Docker, GitHub Actions CI/CD, Azure, Git, Linux, JUnit, Mockito, Jasmine/Karma, Cloudinary \\[1pt]
      \textbf{Communication Skills:} English (Full professional and Academic proficiency), Bengali (Native proficiency)
     }}
  \end{itemize}
@@ -129,10 +129,9 @@
       {Software Engineer}{Oct 2026 -- Present}
       {Millennium Information Solution Limited (MISL) -- Dhaka, Bangladesh}{}
       \resumeItemListStart
-        \resumeItem{Shipped 55 merged MRs across a modular enterprise banking audit platform (Spring Boot / Spring Modulith, Java, PostgreSQL, Angular), owning full-stack features end to end across REST APIs, 14 production SQL migrations, UI screens, and 100+ test files}
-        \resumeItem{Built core business workflows including bulk maker-checker execution (independent per-task transactions up to 500 items), all-or-nothing Excel bulk upload (Apache POI), a dynamic \texttt{\{\{keyword\}\}} template engine, and Keycloak role-based team management}
-        \resumeItem{Eliminated production concurrency lost-update bugs using database pessimistic row locking (\texttt{PESSIMISTIC\_WRITE}) backed by multi-threaded tests, and standardized server-side case-insensitive sorting across 9 backend modules}
-        \resumeItem{Owned full delivery beyond code: gathered requirements on-site at a commercial bank client, shipped Docker release builds, led live workflow walkthroughs, and handled production user support}
+        \resumeItem{Shipped 55 merged MRs across a modular enterprise banking audit platform (Spring Boot / Spring Modulith, Java, PostgreSQL, Angular), owning full-stack features across REST APIs, 14 SQL migrations, UI screens, and 100+ test files}
+        \resumeItem{Built bulk maker-checker execution (up to 500 tasks in independent transactions), all-or-nothing Excel bulk upload (Apache POI), a dynamic \texttt{\{\{keyword\}\}} template engine, and Keycloak role-based team sync}
+        \resumeItem{Fixed production concurrency race conditions using pessimistic row locking (\texttt{PESSIMISTIC\_WRITE}) with multi-threaded tests, standardized server-side sorting across 9 modules, and supported on-site bank deployments and releases}
       \resumeItemListEnd
 
     \vspace{2pt}
@@ -140,7 +139,7 @@
       {Full-Stack Web Developer (Part-time)}{Aug 2025 -- Aug 2026}
       {TechnoPLUS IT -- Remote (Australia)}{}
       \resumeItemListStart
-        \resumeItem{Worked remotely with an Australian team on an existing production Learning Management System (Laravel REST API with a Vue.js admin frontend), shipping features across 15+ domain containers using Repository, Service, and Observer patterns}
+        \resumeItem{Worked remotely with an Australian team on a production Learning Management System (Laravel REST API and Vue.js frontend), shipping features across 15+ domain containers using Repository, Service, and Observer patterns}
         \resumeItem{Independently built a custom H5P interactive lesson-content engine from scratch with learner interaction tracking (xAPI), ordered multi-content lesson tables with soft deletes, and role-based REST APIs (Admin, Teacher, Student)}
       \resumeItemListEnd
   \resumeSubHeadingListEnd
@@ -154,21 +153,28 @@
           {\textbf{\href{https://github.com/Apn7/Moviecrates}{\underline{Moviecrates -- AI Movie Recommender}}} \textit{(Java, Spring Boot, Next.js, PostgreSQL, pgvector, Docker, Azure)}}{Jul 2026}
           \resumeItemListStart
             \resumeItem{Built a full-stack movie platform using Gemini vector embeddings in PostgreSQL (pgvector) and an LLM on Groq to recommend and explain picks, deployed as Docker containers on Azure with GitHub Actions CI/CD}
-            \resumeItem{Hardened auth and AI safety with Google OAuth2 + httpOnly JWT cookies, user-scoped repository boundaries preventing cross-user data leaks, two-layer prompt-injection defense, async background retries, and 71 tests on a real database}
+            \resumeItem{Hardened auth and AI safety with Google OAuth2 + httpOnly JWT cookies, user-scoped repository boundaries preventing cross-user data leaks, two-layer prompt-injection defense, async retries, and 71 tests on a real database}
           \resumeItemListEnd
 
       \resumeProjectHeading
-          {\textbf{\href{https://github.com/Apn7/assignment-hub}{\underline{Assignment Hub -- Role-Based Assignment Platform}}} \textit{(C\#, ASP.NET Core, EF Core, Next.js, PostgreSQL, Azure)}}{Aug 2026}
+          {\textbf{\href{https://github.com/Apn7/System_Project}{\underline{Automated Healthcare System}}} \textit{(Team project -- React, Node.js, Express, MongoDB, Gemini, ChromaDB)}}{Nov 2024}
           \resumeItemListStart
-            \resumeItem{Architected an Admin/Teacher/Student assignment and grading platform in Clean Architecture (four decoupled projects where the compiler enforces business-rule isolation) with a Next.js / TypeScript frontend deployed on Azure}
-            \resumeItem{Verified role authorization, deadline edge cases, and real-Postgres race conditions with 254 automated xUnit/Moq unit and integration tests (24 concurrent submissions confirmed 1 created and 23 clean conflicts)}
+            \resumeItem{Top contributor on a full-stack healthcare platform (appointments with visit-tier pricing, pharmacy cart, blood donor search, ambulance UI), with JWT login, role-based access control, and Cloudinary image uploads}
+            \resumeItem{Built the AI medical chatbot and document pipeline combining Google Gemini, ChromaDB vector search, Tesseract OCR, and PDF/Word parsing for medical report retrieval}
+          \resumeItemListEnd
+
+      \resumeProjectHeading
+          {\textbf{\href{https://github.com/Apn7/Hackathon_Final}{\underline{AI-Powered Learning Platform}}} \textit{(Next.js, React, FastAPI, LangChain, Gemini, Supabase)}}{Jan 2026}
+          \resumeItemListStart
+            \resumeItem{Built onsite during the 24-hour BUET CSE Fest 2026 Hackathon Finals: a course assistant with role-based student and instructor portals on Next.js, FastAPI, and Supabase (PostgreSQL with row-level security)}
+            \resumeItem{Implemented multi-format document ingestion (PDF, DOCX, PPTX) with LangChain and Google Gemini embeddings for semantic search and AI tutoring}
           \resumeItemListEnd
 
       \resumeProjectHeading
           {\textbf{\href{https://github.com/Apn7/Thesis_Pi_Zero}{\underline{SmartCane -- Edge-AI Navigation Aid}}} \textit{(Solo thesis -- Python, Flutter, YOLOv11n, TFLite, Raspberry Pi)}}{Jul 2026}
           \resumeItemListStart
-            \resumeItem{Built a Raspberry Pi smart cane streaming camera frames and ultrasonic distance readings over Wi-Fi TCP to an Android phone app running a fine-tuned YOLOv11n detector (10,241 footpath images, 0.752 test mAP@50, 10.4 fps measured on phone GPU)}
-            \resumeItem{Combined camera detections with sonar through a Bayesian filter to cut false alerts, and added an offline Bengali speech pipeline with a cloud LLM fallback (Groq/Gemini); manuscript in preparation}
+            \resumeItem{Built a Raspberry Pi smart cane streaming camera frames and ultrasonic distance readings over Wi-Fi TCP to an Android phone app running a fine-tuned YOLOv11n detector (10,241 footpath images, 0.752 test mAP@50, 10.4 fps on phone GPU)}
+            \resumeItem{Combined camera detections with sonar via a Bayesian filter to cut false alerts, and added an offline Bengali speech pipeline with a cloud LLM fallback (Groq/Gemini); manuscript in preparation}
           \resumeItemListEnd
 
     \resumeSubHeadingListEnd
@@ -178,7 +184,7 @@
 \section{Activities}
  \begin{itemize}[leftmargin=0.0in, label={}]
     \small{\item{
-     \textbf{BUET CSE Fest 2026 Hackathon -- Finalist} (built a LangChain RAG app onsite) $|$ Dhaka, Bangladesh $|$ Jan 2026 \\[1pt]
+     \textbf{BUET CSE Fest 2026 Hackathon -- Finalist} $|$ Dhaka, Bangladesh $|$ Jan 2026 \\[1pt]
      \textbf{Intra KUET Programming Contest -- Best Team 2k20 Award Winner} $|$ Khulna, Bangladesh $|$ 2024 \\[1pt]
      \textbf{SGIPC (Special Group of Interest in Programming Contest) -- Campaign Editor} $|$ Khulna, Bangladesh $|$ Aug 2023 -- Jul 2026 \\[1pt]
      \textbf{BITFEST 2025 -- Executive Member} $|$ Khulna, Bangladesh $|$ Dec 2024 -- Jan 2025 \\[1pt]
